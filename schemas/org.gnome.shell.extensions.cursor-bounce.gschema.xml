@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.cursor-bounce" path="/org/gnome/shell/extensions/cursor-bounce/">
+    <key name="enabled" type="b">
+      <default>true</default>
+      <summary>Enable Cursor Bounce</summary>
+      <description>Animate the cursor with a spring bounce on mouse clicks.</description>
+    </key>
+
+    <key name="preset" type="s">
+      <default>'screen-studio'</default>
+      <summary>Bounce Preset</summary>
+      <description>Active animation preset (subtle, screen-studio, snappy, playful, or custom).</description>
+    </key>
+
+    <key name="squish-scale" type="d">
+      <default>0.75</default>
+      <range min="0.45" max="0.95"/>
+      <summary>Press Squish Scale</summary>
+      <description>Target cursor scale factor while a mouse button is held down.</description>
+    </key>
+
+    <key name="stiffness" type="d">
+      <default>380.0</default>
+      <range min="150.0" max="1200.0"/>
+      <summary>Spring Stiffness</summary>
+      <description>Spring stiffness controlling bounce speed on release.</description>
+    </key>
+
+    <key name="damping" type="d">
+      <default>19.0</default>
+      <range min="8.0" max="60.0"/>
+      <summary>Spring Damping</summary>
+      <description>Damping factor controlling overshoot and how quickly the bounce settles.</description>
+    </key>
+
+    <key name="touchpad-tap" type="b">
+      <default>true</default>
+      <summary>Touchpad Tap-to-Click Bounce</summary>
+      <description>Trigger cursor bounce on touchpad tap-to-click when GNOME tap-to-click is enabled.</description>
+    </key>
+
+    <key name="rapid-click-smoothing" type="b">
+      <default>true</default>
+      <summary>Slow Down Rapid Clicks</summary>
+      <description>Ensure a minimum squish hold and rhythmic spacing so rapid clicks stay visually smooth.</description>
+    </key>
+
+    <key name="rapid-click-duration" type="d">
+      <default>125.0</default>
+      <range min="40.0" max="300.0"/>
+      <summary>Rapid Click Hold Duration</summary>
+      <description>Minimum squish hold duration (ms) so fast clicks feel relaxed instead of flashing.</description>
+    </key>
+
+    <key name="movement-tilt" type="b">
+      <default>true</default>
+      <summary>Dynamic Movement Tilt</summary>
+      <description>Subtly tilt the cursor in the direction of horizontal motion during click bounce.</description>
+    </key>
+
+    <key name="tilt-threshold" type="d">
+      <default>120.0</default>
+      <range min="0.0" max="1200.0"/>
+      <summary>Tilt Speed Threshold</summary>
+      <description>Minimum horizontal pointer speed (px/s) before dynamic movement tilt engages.</description>
+    </key>
+
+    <key name="tilt-duration" type="d">
+      <default>220.0</default>
+      <range min="80.0" max="600.0"/>
+      <summary>Tilt Duration</summary>
+      <description>How long (ms) the tilt takes to settle back to upright.</description>
+    </key>
+
+    <key name="toggle-shortcut" type="as">
+      <default>['&lt;Super&gt;&lt;Alt&gt;b']</default>
+      <summary>Toggle Shortcut</summary>
+      <description>Global keyboard shortcut to toggle Cursor Bounce on or off.</description>
+    </key>
+  </schema>
+</schemalist>

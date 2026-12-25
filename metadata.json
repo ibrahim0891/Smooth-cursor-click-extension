@@ -1,0 +1,12 @@
+{
+  "uuid": "cursor-bounce@ibrahim",
+  "name": "Cursor Bounce",
+  "description": "Screen Studio-style damped spring cursor bounce animation on mouse clicks.",
+  "shell-version": [
+    "46",
+    "47",
+    "48"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.cursor-bounce",
+  "version": 1
+}
